@@ -49,6 +49,7 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 	- `docs/build-and-test.md`
 	- `docs/contribution-workflow.md`
 	- `docs/design-principles.md`
+	- Reusable Agent Skills belong under `.agents/skills/`.
 
 ## Workflow
 
@@ -58,6 +59,7 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 - If a request depends on missing project rules or technical decisions, surface that dependency instead of guessing.
 - When generating or editing code, keep the scope aligned with the requested area and preserve semantic grouping.
 - Commit messages must follow the template defined in `docs/templates/commit-message.md`.
+- Reusable task-specific agent behavior should be captured as Skills under `.agents/skills/` rather than duplicated in chat instructions.
 
 ## Validation
 

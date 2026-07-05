@@ -11,6 +11,7 @@ This document defines how code should be organized across the repository.
 - Prefer structures such as `config/helpers`, `config/constants`, or equivalent scoped groupings when they improve clarity.
 - Avoid scattering related files across unrelated folders when a clear semantic grouping exists.
 - Keep modules focused, small, and easy to reason about.
+- When the folder name already provides the domain context, prefer short semantic filenames such as `client`, `config`, `types`, and `index` instead of repeating the domain name in every file.
 
 ## TypeScript Structure
 
@@ -35,6 +36,11 @@ src/
   core/
   domain/
   infrastructure/
+    azure-devops/
+      client.ts
+      config.ts
+      types.ts
+      index.ts
 ```
 
 ## Notes

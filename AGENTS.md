@@ -12,6 +12,7 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 - Prefer grouped modules such as `config/helpers`, `config/constants`, or equivalent structures that keep related code close together.
 - Keep modules focused and easy to distinguish by responsibility.
 - Avoid scattering related files across unrelated folders when a clear semantic grouping exists.
+- When the folder context already establishes the domain, prefer short semantic filenames such as `client`, `config`, `types`, and `index` instead of repeating the domain name in every file.
 
 ## Language and Paradigm
 

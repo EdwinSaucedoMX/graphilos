@@ -1,0 +1,79 @@
+# ProjectGraph
+
+[![Status](https://img.shields.io/badge/status-under%20development-orange)](https://img.shields.io/)
+[![TypeScript](https://img.shields.io/badge/language-TypeScript-3178C6)](https://www.typescriptlang.org/)
+[![MIT License](https://img.shields.io/badge/license-MIT-brightgreen)](LICENSE)
+
+ProjectGraph is a headless and agnostic library for JavaScript and TypeScript, designed to generate diagrams from a custom DSL and turn them into data structures ready for validation, transformation, and rendering across different environments.
+
+## Features
+
+- Headless: the core does not depend on any user interface or visual framework.
+- Domain-agnostic: it can adapt to different kinds of diagrams and visual models.
+- Custom DSL: it allows nodes, relationships, and groupings to be described through a declarative syntax.
+- Graph-based model: it supports nodes, edges, groups, and future semantic extensions.
+- Built for JavaScript and TypeScript: designed to fit naturally into modern development ecosystems.
+
+## Project Status
+
+ProjectGraph is in an early design and documentation phase. At this stage, the DSL syntax, the base intermediate representation model, and the overall library architecture are being defined.
+
+## Architecture
+
+> This section will describe the overall project structure, its main modules, and the relationship between the parser, AST, IR, and the possible adapters or exporters.
+
+- `Core`: responsible for parsing, validation, and internal transformation.
+- `DSL`: defines the input syntax used to describe nodes, relationships, and groups.
+- `AST`: represents the syntactic structure of the input text.
+- `IR`: contains the normalized intermediate representation for consumption.
+- `Adapters`: exporters or integrations for different environments or visualizers.
+
+## Technologies
+
+> This section will list the main technologies used in the project once they are fully defined.
+
+- TypeScript
+- Node.js
+- Parsing and validation tools to be defined
+- Additional frameworks or libraries to be defined
+
+## Installation
+
+> This section will be completed once the package is published or the official installation flow is defined.
+
+```bash
+npm install projectgraph
+```
+
+```ts
+import { ProjectGraph } from "projectgraph";
+```
+
+## Usage Example
+
+> This section will be completed once the DSL syntax has been defined.
+
+```ts
+// Example to be defined
+```
+
+## Roadmap
+
+- Define the initial DSL syntax.
+- Design the base model for nodes, edges, and groups.
+- Implement the parser and validation layer.
+- Generate the initial IR.
+- Prepare the first exporter or adapter.
+
+## Contributing
+
+> This section will describe the contribution guidelines once the project workflows, code standards, and review process are defined.
+
+1. Fork the repository or create a working branch.
+2. Make changes following the project conventions.
+3. Add or update tests when applicable.
+4. Open a pull request with a clear description of the changes.
+
+## License
+
+This project is distributed under the MIT License. See the `LICENSE` file for more details.

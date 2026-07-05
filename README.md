@@ -39,7 +39,7 @@ ProjectGraph is in an early design and documentation phase. At this stage, the D
 
 ## Azure DevOps Connection
 
-ProjectGraph will use Azure DevOps as the central planning system for tickets, tasks, and roadmap tracking.
+ProjectGraph uses Azure DevOps as supporting planning and tracking tooling for the repository, separate from the core diagram-generation library.
 
 The repository is configured to read Azure DevOps connection values from the local `.env` file through a runtime helper. The skill or chat layer should never print or expose secret values. The expected variables are:
 

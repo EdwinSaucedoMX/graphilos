@@ -43,6 +43,12 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 - `README.md` is the public-facing project overview.
 - `LICENSE` contains the MIT license for the repository.
 - Technical, architectural, workflow, and implementation documentation belongs in `docs/`.
+- Core documentation files:
+	- `docs/code-organization.md`
+	- `docs/architecture.md`
+	- `docs/build-and-test.md`
+	- `docs/contribution-workflow.md`
+	- `docs/design-principles.md`
 
 ## Workflow
 

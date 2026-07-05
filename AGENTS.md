@@ -1,0 +1,65 @@
+# ProjectGraph Agent Guidelines
+
+## Scope
+
+These instructions apply to the entire repository.
+
+Keep changes minimal, consistent with the current repository content, and avoid introducing assumptions that are not explicitly defined.
+
+## Code Organization
+
+- Organize code semantically by scope or role using collocation.
+- Prefer grouped modules such as `config/helpers`, `config/constants`, or equivalent structures that keep related code close together.
+- Keep modules focused and easy to distinguish by responsibility.
+- Avoid scattering related files across unrelated folders when a clear semantic grouping exists.
+
+## Language and Paradigm
+
+- Write all implementation code in TypeScript.
+- Use OOP as the default design approach when it improves clarity and maintainability.
+- Prefer encapsulation, composition, and clear class responsibilities.
+- Apply design patterns when they are justified by the problem, such as Builder, Adapter, Factory, Strategy, or similar patterns.
+
+## Design Principles
+
+- Follow SOLID principles in all implementation work.
+- Follow OOP best practices and the core pillars of object-oriented design.
+- When persistence, storage, or transactional behavior is involved, design with ACID principles in mind.
+- Favor explicit, maintainable, and reusable abstractions over ad hoc solutions.
+
+## Documentation Rules
+
+- Keep the documentation in English to match the current repository language.
+- Prefer clear, concise wording over speculative detail.
+- Do not invent project behavior, APIs, or implementation details that have not been defined yet.
+- When a topic is still pending definition, use a short placeholder instead of filling in incomplete information.
+- Create new documentation files under `docs/`.
+- Use semantic file names that reflect the document content and follow the repository conventions.
+- Keep documentation organized by topic when more than one file is needed.
+- Reusable templates live under `docs/templates/` and should be referenced from this file instead of duplicated here.
+
+## Repository Files
+
+- `README.md` is the public-facing project overview.
+- `LICENSE` contains the MIT license for the repository.
+- Technical, architectural, workflow, and implementation documentation belongs in `docs/`.
+
+## Workflow
+
+- Make the smallest change needed to satisfy the request.
+- Preserve the existing structure and tone of the documentation unless a change is explicitly requested.
+- Update related documentation when a change affects project description or guidance.
+- If a request depends on missing project rules or technical decisions, surface that dependency instead of guessing.
+- When generating or editing code, keep the scope aligned with the requested area and preserve semantic grouping.
+- Commit messages must follow the template defined in `docs/templates/commit-message.md`.
+
+## Validation
+
+- Check that new or updated text is internally consistent.
+- Verify file names, paths, and references before finalizing a change.
+- Prefer simple, reviewable edits while the project is still being defined.
+- Validate that new files are placed in the correct folder and that their names match the intended content.
+
+## Notes
+
+- Additional technical details, architecture notes, build guidance, and test conventions should be documented under `docs/` using semantic filenames.

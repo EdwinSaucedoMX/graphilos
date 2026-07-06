@@ -20,6 +20,7 @@
 		"clean": "node -e \"require('fs').rmSync('dist', { recursive: true, force: true })\"",
 		"build": "npm run clean && tsc -p tsconfig.json",
 		"check": "tsc -p tsconfig.json --noEmit",
+		"azdo": "node dist/cli/azure-devops.js",
 		"test": "npm run check"
 	},
 	"engines": {

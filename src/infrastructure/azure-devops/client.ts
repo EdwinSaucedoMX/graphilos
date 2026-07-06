@@ -54,7 +54,7 @@ export class AzureDevOpsClient {
 	}
 
 	async queryWorkItems(wiql: string): Promise<AzureDevOpsQueryResult> {
-		const response = await this.request<{ workItems?: AzureDevOpsWorkItemReference[]; count: number }>(`${this.projectPath}/_apis/wit/wiql?api-version=${this.apiVersion}`, {
+		const response = await this.request<{ workItems?: AzureDevOpsWorkItemReference[]; count: number }>(`${this.projectPath}/_apis/wit/wiql?api-version=7.0`, {
 			method: 'POST',
 			body: JSON.stringify({ query: wiql }),
 			headers: {

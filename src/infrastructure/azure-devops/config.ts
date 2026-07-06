@@ -15,13 +15,27 @@ function readOptionalEnv(name: string): string | undefined {
 }
 
 export function loadAzureDevOpsConfig(): AzureDevOpsConfig {
-	return {
+	const config: AzureDevOpsConfig = {
 		orgUrl: readRequiredEnv('AZDO_ORG_URL'),
 		project: readRequiredEnv('AZDO_PROJECT'),
 		pat: readRequiredEnv('AZDO_PAT'),
 		apiVersion: readOptionalEnv('AZDO_API_VERSION') ?? '7.1-preview.3',
-		defaultAreaPath: readOptionalEnv('AZDO_DEFAULT_AREA_PATH'),
-		defaultIterationPath: readOptionalEnv('AZDO_DEFAULT_ITERATION_PATH'),
-		defaultAssignee: readOptionalEnv('AZDO_DEFAULT_ASSIGNEE'),
 	};
+
+	const defaultAreaPath = readOptionalEnv('AZDO_DEFAULT_AREA_PATH');
+	if (defaultAreaPath) {
+		config.defaultAreaPath = defaultAreaPath;
+	}
+
+	const defaultIterationPath = readOptionalEnv('AZDO_DEFAULT_ITERATION_PATH');
+	if (defaultIterationPath) {
+		config.defaultIterationPath = defaultIterationPath;
+	}
+
+	const defaultAssignee = readOptionalEnv('AZDO_DEFAULT_ASSIGNEE');
+	if (defaultAssignee) {
+		config.defaultAssignee = defaultAssignee;
+	}
+
+	return config;
 }

@@ -18,58 +18,47 @@ Use the package manager that matches the local environment or the repository set
 ### npm
 
 ```bash
-npm install
+### pnpm
 ```
 
-### pnpm
-
-```bash
 pnpm install
-```
-
-### yarn
 
 ```bash
-yarn install
-```
+Use the available scripts defined in the package manifest.
 
-### bun
-
-```bash
-bun install
-```
-
-## Build
-
-Use the available build script once the project tooling is defined.
-
-### npm
+### npm type check
 
 ```bash
-npm run build
+### pnpm type check
 ```
 
+pnpm run check
+
+```bash
 ### pnpm
+```
+
+pnpm run build
 
 ```bash
 pnpm run build
 ```
 
 ### yarn
-
+### pnpm
 ```bash
 yarn build
-```
+pnpm test
 
 ### bun
 
 ```bash
 bun run build
-```
+- Keep commands aligned with the package manager used by the current workspace.
 
 ## Test
 
-Use the available test script once the project tooling is defined.
+Use the available test script for the current TypeScript scaffold.
 
 ### npm
 

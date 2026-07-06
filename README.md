@@ -71,7 +71,7 @@ The recommended implementation keeps the secret handling inside the local runtim
 > This section will be completed once the package is published or the official installation flow is defined.
 
 ```bash
-npm install projectgraph
+pnpm add projectgraph
 ```
 
 ```ts

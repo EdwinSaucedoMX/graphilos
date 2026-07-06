@@ -26,6 +26,10 @@ Supported types: Epic, Feature, User Story, Task, Bug
 }
 
 function parseCommand(argv: string[]): ParsedCommand {
+	if (argv[0] === '--') {
+		argv = argv.slice(1);
+	}
+
 	if (argv.length === 0 || argv[0] === '--help' || argv[0] === '-h') {
 		printUsage();
 		process.exit(0);

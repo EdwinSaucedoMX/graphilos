@@ -1,4 +1,34 @@
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
 import type { AzureDevOpsConfig } from './types';
+
+function loadLocalDotEnv(): void {
+	const dotEnvPath = resolve(process.cwd(), '.env');
+
+	try {
+		const content = readFileSync(dotEnvPath, 'utf8');
+		for (const line of content.split(/\r?\n/)) {
+			const trimmedLine = line.trim();
+			if (!trimmedLine || trimmedLine.startsWith('#')) {
+				continue;
+			}
+
+			const separatorIndex = trimmedLine.indexOf('=');
+			if (separatorIndex <= 0) {
+				continue;
+			}
+
+			const key = trimmedLine.slice(0, separatorIndex).trim();
+			const value = trimmedLine.slice(separatorIndex + 1).trim();
+			if (!process.env[key] && value.length > 0) {
+				process.env[key] = value;
+			}
+		}
+	} catch {
+		// No local .env file available; fall back to the current process environment.
+	}
+}
 
 function readRequiredEnv(name: string): string {
 	const value = process.env[name];
@@ -15,6 +45,8 @@ function readOptionalEnv(name: string): string | undefined {
 }
 
 export function loadAzureDevOpsConfig(): AzureDevOpsConfig {
+	loadLocalDotEnv();
+
 	const config: AzureDevOpsConfig = {
 		orgUrl: readRequiredEnv('AZDO_ORG_URL'),
 		project: readRequiredEnv('AZDO_PROJECT'),

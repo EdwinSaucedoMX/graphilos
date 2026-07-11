@@ -25,6 +25,8 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 
 - Follow SOLID principles in all implementation work.
 - Follow OOP best practices and the core pillars of object-oriented design.
+- Follow strict pure Object-Oriented Programming (OOP) guidelines, avoiding hybrid functional paradigms in the core library, as detailed in docs/design-principles.md.
+- Enforce strict test-driven development: every code change must have a corresponding Jest unit test as defined in docs/design-principles.md.
 - When persistence, storage, or transactional behavior is involved, design with ACID principles in mind.
 - Favor explicit, maintainable, and reusable abstractions over ad hoc solutions.
 
@@ -43,6 +45,7 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 
 - `README.md` is the public-facing project overview.
 - `LICENSE` contains the MIT license for the repository.
+- The active Azure DevOps project for tracking is `graphilos`.
 - Technical, architectural, workflow, and implementation documentation belongs in `docs/`.
 - Core documentation files:
 	- `docs/code-organization.md`
@@ -50,6 +53,7 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 	- `docs/build-and-test.md`
 	- `docs/contribution-workflow.md`
 	- `docs/design-principles.md`
+	- `docs/azure-devops-workflow.md`
 	- Reusable Agent Skills belong under `.agents/skills/`.
 
 ## Workflow

@@ -7,11 +7,16 @@ This document summarizes the implementation principles that should guide the pro
 ## Principles
 
 - Use TypeScript for implementation.
-- Use OOP as the default design style when it improves clarity and maintainability.
+- Use pure Object-Oriented Programming (OOP) as the absolute design paradigm. Do not implement functional/OOP hybrids in the core package.
 - Apply SOLID principles consistently.
 - Apply core OOP best practices, including encapsulation, abstraction, inheritance, and polymorphism where appropriate.
 - Use design patterns when they solve a real problem and improve maintainability.
 - Consider ACID principles when a feature involves persistence, transactions, or storage behavior.
+
+## Testing and Dependency Constraints
+
+- **Strict Testing**: Every task that introduces or modifies core logic MUST write or update its corresponding unit tests using Jest. No core change will be committed without passing automated test suites.
+- **Zero Dependencies (Core)**: The core compilation library (Parser, AST, IR, Adapters) must have 0 external dependencies. External packages are allowed only in `devDependencies` for testing (Jest, ts-jest, types) and documentation.
 
 ## Architectural Preferences
 

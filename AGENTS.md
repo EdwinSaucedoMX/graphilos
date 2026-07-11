@@ -65,6 +65,7 @@ Keep changes minimal, consistent with the current repository content, and avoid 
 - When generating or editing code, keep the scope aligned with the requested area and preserve semantic grouping.
 - Before closing or transitioning any work item, pause execution to allow the user to perform manual review.
 - Always provide clear instructions on how the user can run and verify the changes manually.
+- When creating temporary test/QA scripts, always include performance timing measurements (using native `console.time` / `console.timeEnd` or similar) to print the execution duration.
 - Do not commit or persist temporary test/QA scripts; they must be deleted from the workspace when the user requests the final commit message.
 - Commit messages must follow the template defined in `docs/templates/commit-message.md`.
 - Reusable task-specific agent behavior should be captured as Skills under `.agents/skills/` rather than duplicated in chat instructions.

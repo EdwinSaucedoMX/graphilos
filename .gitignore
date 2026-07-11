@@ -30,3 +30,6 @@ Thumbs.db
 # Temporary files
 tmp/
 temp/
+
+# Agent config
+.agents/mcp_config.json

@@ -37,35 +37,6 @@ ProjectGraph is in an early design and documentation phase. At this stage, the D
 - Parsing and validation tools to be defined
 - Additional frameworks or libraries to be defined
 
-## Azure DevOps Connection
-
-ProjectGraph uses Azure DevOps as supporting planning and tracking tooling for the repository, separate from the core diagram-generation library.
-
-The repository is configured to read Azure DevOps connection values from the local `.env` file through a runtime helper. The skill or chat layer should never print or expose secret values. The expected variables are:
-
-- `AZDO_ORG_URL`
-- `AZDO_PROJECT`
-- `AZDO_PAT`
-- `AZDO_API_VERSION`
-
-Optional planning defaults can also be provided:
-
-- `AZDO_DEFAULT_AREA_PATH`
-- `AZDO_DEFAULT_ITERATION_PATH`
-- `AZDO_DEFAULT_ASSIGNEE`
-
-Supported work item types for this workflow are:
-
-- Epics
-- Features
-- User Stories
-- Tasks
-- Bugs
-
-The workflow supports create, read, update, query, comment, and state transition operations. Deletion is intentionally excluded; when a resource should no longer be used, prefer closing, resolving, or marking it inactive instead.
-
-The recommended implementation keeps the secret handling inside the local runtime layer, so the model only receives sanitized results and never the raw PAT or environment values.
-
 ## Installation
 
 > This section will be completed once the package is published or the official installation flow is defined.

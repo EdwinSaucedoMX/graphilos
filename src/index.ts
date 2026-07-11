@@ -1,1 +1,3 @@
-export * from './infrastructure/azure-devops';
+export class ProjectGraph {
+	// TODO: Implement ProjectGraph core
+}

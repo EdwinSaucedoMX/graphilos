@@ -51,11 +51,25 @@ import { Graphilos } from "graphilos";
 
 ## Usage Example
 
-> This section will be completed once the DSL syntax has been defined.
+Graphilos allows you to compile DSL graph definitions into flat or recursive JSON, as well as Mermaid.js flowchart code:
 
-```ts
-// Example to be defined
+```typescript
+import { GraphilosCompiler, JSONAdapter, MermaidAdapter } from "graphilos";
+
+const dsl = `
+  node A "API Gateway"
+  node B "Auth Service"
+  edge A -> B
+`;
+
+// Compile to flat JSON
+const jsonOutput = GraphilosCompiler.compile(dsl, new JSONAdapter());
+
+// Compile to Mermaid.js Flowchart
+const mermaidMarkup = GraphilosCompiler.compile(dsl, new MermaidAdapter());
 ```
+
+For more details on serialization options (such as cycle-safe hierarchical trees), programmatic domain queries, and exception handling, see the full [API Usage Guide](docs/usage.md).
 
 ## Roadmap
 

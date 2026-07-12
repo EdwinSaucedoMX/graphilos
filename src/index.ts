@@ -3,8 +3,9 @@ import { Parser } from './core/dsl/parser';
 import { Graph } from './core/model/graph';
 import { Adapter } from './adapters/types';
 
-export { Adapter } from './adapters/types';
-export { JSONAdapter, JSONAdapterOptions } from './adapters/json';
+export type { Adapter } from './adapters/types';
+export { JSONAdapter } from './adapters/json';
+export type { JSONAdapterOptions } from './adapters/json';
 export { MermaidAdapter } from './adapters/mermaid';
 export { Graph } from './core/model/graph';
 export { Node } from './core/model/node';

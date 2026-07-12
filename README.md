@@ -1,10 +1,10 @@
-# ProjectGraph
+# Graphilos
 
 [![Status](https://img.shields.io/badge/status-under%20development-orange)](https://img.shields.io/)
 [![TypeScript](https://img.shields.io/badge/language-TypeScript-3178C6)](https://www.typescriptlang.org/)
 [![MIT License](https://img.shields.io/badge/license-MIT-brightgreen)](LICENSE)
 
-ProjectGraph is a headless and agnostic library for JavaScript and TypeScript, designed to generate diagrams from a custom DSL and turn them into data structures ready for validation, transformation, and rendering across different environments.
+Graphilos is a headless and agnostic library for JavaScript and TypeScript, designed to generate diagrams from a custom DSL and turn them into data structures ready for validation, transformation, and rendering across different environments.
 
 ## Features
 
@@ -16,7 +16,7 @@ ProjectGraph is a headless and agnostic library for JavaScript and TypeScript, d
 
 ## Project Status
 
-ProjectGraph is in an early design and documentation phase. At this stage, the DSL syntax, the base intermediate representation model, and the overall library architecture are being defined.
+Graphilos is in an early design and documentation phase. At this stage, the DSL syntax, the base intermediate representation model, and the overall library architecture are being defined.
 
 ## Architecture
 
@@ -42,11 +42,11 @@ ProjectGraph is in an early design and documentation phase. At this stage, the D
 > This section will be completed once the package is published or the official installation flow is defined.
 
 ```bash
-pnpm add projectgraph
+pnpm add graphilos
 ```
 
 ```ts
-import { ProjectGraph } from "projectgraph";
+import { Graphilos } from "graphilos";
 ```
 
 ## Usage Example

@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document describes the intended high-level architecture of ProjectGraph.
+This document describes the intended high-level architecture of Graphilos.
 
 ## Core Direction
 

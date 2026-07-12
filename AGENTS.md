@@ -1,4 +1,4 @@
-# ProjectGraph Agent Guidelines
+# Graphilos Agent Guidelines
 
 ## Scope
 

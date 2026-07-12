@@ -7,7 +7,7 @@ user-invocable: true
 
 # Azure DevOps Work Items Skill
 
-Use this skill when the user asks to create, update, query, comment on, or transition Azure DevOps work items for the ProjectGraph planning workflow.
+Use this skill when the user asks to create, update, query, comment on, or transition Azure DevOps work items for the Graphilos planning workflow.
 
 ## Goal
 

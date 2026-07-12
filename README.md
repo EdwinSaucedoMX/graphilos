@@ -16,7 +16,7 @@ Graphilos is a headless and agnostic library for JavaScript and TypeScript, desi
 
 ## Project Status
 
-Graphilos is in an early design and documentation phase. At this stage, the DSL syntax, the base intermediate representation model, and the overall library architecture are being defined.
+Graphilos has successfully completed **Milestone 1 (Core Compiler Engine MVP)**. The library is fully functional, type-safe, and ready to compile custom DSL scripts into flat/recursive JSON structures and Mermaid.js diagrams.
 
 ## Architecture
 
@@ -73,11 +73,21 @@ For more details on serialization options (such as cycle-safe hierarchical trees
 
 ## Roadmap
 
-- Define the initial DSL syntax.
-- Design the base model for nodes, edges, and groups.
-- Implement the parser and validation layer.
-- Generate the initial IR.
-- Prepare the first exporter or adapter.
+### Milestone 1: Core Engine MVP (Completed)
+- [x] Define initial keyword-based DSL syntax
+- [x] Design base domain model for nodes and edges
+- [x] Implement token scanner and recursive-descent parser
+- [x] Generate validated intermediate representation (IR) with semantic checks (duplicate IDs, dangling edges)
+- [x] Build Flat & Recursive JSON adapters (with cycle-breaker) and Mermaid.js exporter
+
+### Milestone 2: Extended Semantic Features (Planned)
+- [ ] Support node grouping and nesting representation inside the DSL, AST, and IR
+- [ ] Support metadata/styling attributes on nodes and edges (labels, shapes, colors)
+- [ ] Build a validation engine rule config (e.g. cycle detection toggles)
+
+### Milestone 3: Tooling & Integrations (Future)
+- [ ] Create official CLI utility runner
+- [ ] Develop official visual React/Vite renderer integration package
 
 ## Contributing
 
